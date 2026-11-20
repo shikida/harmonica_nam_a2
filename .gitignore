@@ -1,0 +1,6 @@
+/.venv/
+/NeuralAmpModelerCore/
+/neural-amp-modeler/
+/*.wav
+/harmonica_synthetic_a2.nam
+/treino_a2/
